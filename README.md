@@ -74,7 +74,7 @@ This simulates real chat-app architecture used in modern SaaS platforms.
 
 - Typing indicators
 - Online status
-- Group chats
+- Friends Accepting and Chatting
 - Media sharing
 
 
